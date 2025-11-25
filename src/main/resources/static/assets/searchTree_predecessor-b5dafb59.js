@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as s,a as r}from"./index-218b880e.js";const o={name:"ExternalHtml"},c={style:{width:"100%",height:"100%"}},a=r("iframe",{src:"/public/bstPre.html",width:"100%",height:"100%",frameborder:"0"},null,-1),n=[a];function _(i,d,h,l,p,m){return t(),s("div",c,n)}const u=e(o,[["render",_]]);export{u as default};

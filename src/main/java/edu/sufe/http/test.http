@@ -1,0 +1,76 @@
+### 获取所用用户的用户名与密码
+GET http://localhost:8080/all
+Accept: application/json
+
+### 发送POST请求
+POST http://localhost:8080/login
+Content-Type: application/json
+
+{
+  "name": "wxy",
+  "password": "wxy"
+}
+### swaggerui
+GET http://localhost:8080/swagger-ui.html
+
+### 测试注册
+POST http://localhost:8080/api/register
+Content-Type: application/json
+
+{
+  "username": "test123",
+  "id": "",
+  "password": "test123",
+  "email": "",
+  "tel": "",
+  "level": 0,
+  "exp": 0,
+  "createTime": "2025-10-17T07:24:20.590Z",
+  "updateTime": "2025-10-17T07:24:20.590Z"
+}
+
+### 1. 获取评论列表
+GET http://localhost:8080/api/comments?courseId=101&courseType=video&page=1&size=5
+Accept: application/json
+
+### 2. 获取评论详情
+GET http://localhost:8080/api/comments/1
+Accept: application/json
+
+### 3. 发布评论
+POST http://localhost:8080/api/comments
+Content-Type: application/json
+
+{
+  "courseId": "101",
+  "courseType": "video",
+  "userId": 1001,
+  "username": "zhangsan",
+  "anonymous": false,
+  "content": "这门课程非常棒！",
+  "htmlContent": "<p>这门课程非常棒！</p>",
+  "clientTempId": "uuid-111-222"
+}
+
+### 4. 编辑评论
+PUT http://localhost:8080/api/comments/1
+Content-Type: application/json
+
+{
+  "userId": 1001,
+  "content": "这门课程非常棒！(修改版)",
+  "htmlContent": "<p>这门课程非常棒！(修改版)</p>"
+}
+
+### 5. 点赞
+POST http://localhost:8080/api/comments/1/like
+Content-Type: application/json
+
+{
+  "userId": 1002,
+  "username": "lisi"
+}
+
+### 6. 删除评论
+DELETE http://localhost:8080/api/comments/1?userId=1001
+Accept: application/json

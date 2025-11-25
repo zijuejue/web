@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as s,a as o}from"./index-218b880e.js";const r={name:"ExternalHtml"},a={style:{width:"100%",height:"100%"}},c=o("iframe",{src:"/public/kruskal.html",width:"100%",height:"100%",frameborder:"0"},null,-1),n=[c];function _(i,l,d,h,m,p){return t(),s("div",a,n)}const u=e(r,[["render",_]]);export{u as default};

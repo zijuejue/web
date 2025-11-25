@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as o,a as s}from"./index-648d2905.js";const a={name:"ExternalHtml"},c={style:{width:"100%",height:"100%"}},r=s("iframe",{src:"/public/堆排序.html",width:"100%",height:"100%",frameborder:"0"},null,-1),n=[r];function _(i,d,h,l,p,m){return t(),o("div",c,n)}const u=e(a,[["render",_]]);export{u as default};

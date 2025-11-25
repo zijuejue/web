@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as o,a as s}from"./index-218b880e.js";const c={name:"ExternalHtml"},r={style:{width:"100%",height:"100%"}},a=s("iframe",{src:"/public/DFS.html",width:"100%",height:"100%",frameborder:"0"},null,-1),n=[a];function _(i,d,h,l,m,p){return t(),o("div",r,n)}const u=e(c,[["render",_]]);export{u as default};

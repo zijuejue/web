@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as o,a as s}from"./index-648d2905.js";const c={name:"ExternalHtml"},r={style:{width:"100%",height:"100%"}},a=s("iframe",{src:"/public/floyd.html",width:"100%",height:"100%",frameborder:"0"},null,-1),n=[a];function _(d,i,l,h,f,m){return t(),o("div",r,n)}const u=e(c,[["render",_]]);export{u as default};

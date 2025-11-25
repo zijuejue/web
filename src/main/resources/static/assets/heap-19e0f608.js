@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as o,a as s}from"./index-218b880e.js";const a={name:"ExternalHtml"},r={style:{width:"100%",height:"100%"}},c=s("iframe",{src:"/public/heapSort.html",width:"100%",height:"100%",frameborder:"0"},null,-1),n=[c];function _(i,h,d,l,p,m){return t(),o("div",r,n)}const u=e(a,[["render",_]]);export{u as default};

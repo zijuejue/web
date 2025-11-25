@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as s,a as o}from"./index-648d2905.js";const c={name:"ExternalHtml"},r={style:{width:"100%",height:"100%"}},a=o("iframe",{src:"/public/二叉搜索树后继.html",width:"100%",height:"100%",frameborder:"0"},null,-1),n=[a];function _(i,d,h,l,m,p){return t(),s("div",r,n)}const u=e(c,[["render",_]]);export{u as default};

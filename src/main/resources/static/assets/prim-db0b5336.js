@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as o,a as s}from"./index-648d2905.js";const r={name:"ExternalHtml"},c={style:{width:"100%",height:"100%"}},a=s("iframe",{src:"/public/prim.html",width:"100%",height:"100%",frameborder:"0"},null,-1),n=[a];function i(_,d,h,l,m,p){return t(),o("div",c,n)}const u=e(r,[["render",i]]);export{u as default};

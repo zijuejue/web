@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Diagram>
+  <ID>JAVA</ID>
+  <OriginalElement>com.example.bean.ActionBean</OriginalElement>
+  <nodes>
+    <node x="-50.0" y="386.0">com.example.controller.ForwardController</node>
+    <node x="-898.5" y="518.0">com.example.controller.ActionController</node>
+    <node x="-722.0" y="1068.0">com.example.controller.MySQLController</node>
+    <node x="-1075.0" y="249.0">com.example.dao.ActionDaoImpl</node>
+    <node x="-1075.0" y="-20.0">com.example.dao.ActionDao</node>
+    <node x="-397.0" y="1092.0">com.example.controller.FriendController</node>
+    <node x="-445.0" y="895.0">com.example.dao.FriendDaoImpl</node>
+    <node x="-1075.0" y="1092.0">com.example.controller.UserController</node>
+    <node x="-445.0" y="686.0">com.example.dao.FriendDao</node>
+    <node x="-612.0" y="141.0">com.example.bean.ActionBean</node>
+    <node x="-765.0" y="859.0">com.example.dao.UserDaoImpl</node>
+    <node x="184.0" y="650.0">com.example.bean.FriendBean</node>
+    <node x="-88.5" y="92.23522727272734">com.example.controller.WebSocketController</node>
+    <node x="-765.0" y="650.0">com.example.dao.UserDao</node>
+    <node x="-30.0" y="518.0">com.example.configuration.MyCorsFilter</node>
+    <node x="-60.0" y="650.0">com.example.bean.UserBean</node>
+    <node x="-143.0" y="244.85340909090922">com.example.configuration.WebSocketConfig</node>
+  </nodes>
+  <notes />
+  <edges>
+    <edge source="com.example.controller.FriendController" target="com.example.dao.UserDaoImpl" relationship="TO_ONE">
+      <point x="0.0" y="-43.5" />
+      <point x="-275.0" y="1038.0" />
+      <point x="-615.0" y="1038.0" />
+      <point x="0.0" y="79.5" />
+    </edge>
+    <edge source="com.example.controller.MySQLController" target="com.example.dao.UserDaoImpl" relationship="TO_ONE">
+      <point x="0.0" y="-67.5" />
+      <point x="0.0" y="79.5" />
+    </edge>
+    <edge source="com.example.dao.ActionDaoImpl" target="com.example.dao.ActionDao" relationship="REALIZATION">
+      <point x="0.0" y="-55.5" />
+      <point x="0.0" y="55.5" />
+    </edge>
+    <edge source="com.example.controller.ActionController" target="com.example.bean.ActionBean" relationship="CREATE">
+      <point x="108.0" y="-43.5" />
+      <point x="-574.5" y="493.0" />
+      <point x="-511.5" y="493.0" />
+      <point x="0.0" y="163.5" />
+    </edge>
+    <edge source="com.example.controller.FriendController" target="com.example.dao.FriendDaoImpl" relationship="TO_ONE">
+      <point x="0.0" y="-43.5" />
+      <point x="0.0" y="43.5" />
+    </edge>
+    <edge source="com.example.dao.UserDaoImpl" target="com.example.dao.UserDao" relationship="REALIZATION">
+      <point x="0.0" y="-79.5" />
+      <point x="0.0" y="79.5" />
+    </edge>
+    <edge source="com.example.controller.ActionController" target="com.example.dao.ActionDaoImpl" relationship="TO_ONE">
+      <point x="-108.0" y="-43.5" />
+      <point x="-790.5" y="493.0" />
+      <point x="-853.5" y="493.0" />
+      <point x="0.0" y="55.5" />
+    </edge>
+    <edge source="com.example.controller.UserController" target="com.example.dao.UserDaoImpl" relationship="TO_ONE">
+      <point x="0.0" y="-43.5" />
+      <point x="-908.5" y="1048.0" />
+      <point x="-615.0" y="1048.0" />
+      <point x="0.0" y="79.5" />
+    </edge>
+    <edge source="com.example.dao.FriendDaoImpl" target="com.example.dao.FriendDao" relationship="REALIZATION">
+      <point x="0.0" y="-43.5" />
+      <point x="0.0" y="43.5" />
+    </edge>
+  </edges>
+  <settings layout="分层" zoom="0.6290207290922087" showDependencies="true" x="-494.1823863636364" y="679.5" />
+  <SelectedNodes>
+    <node>com.example.controller.ForwardController</node>
+  </SelectedNodes>
+  <Categories>
+    <Category>方法</Category>
+  </Categories>
+  <SCOPE>All</SCOPE>
+  <VISIBILITY>private</VISIBILITY>
+</Diagram>
+

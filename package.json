@@ -1,0 +1,9 @@
+{
+  "name": "project_new",
+  "version": "1.0.0",
+  "dependencies": {
+    "qs": "^6.13.0",
+    "sockjs-client": "^1.6.1",
+    "stompjs": "^2.3.3"
+  }
+}

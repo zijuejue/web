@@ -1,0 +1,1 @@
+import{_ as t,o as e,c as s,a as o}from"./index-218b880e.js";const r={name:"ExternalHtml"},a={style:{width:"100%",height:"100%"}},c=o("iframe",{src:"/public/Dijkstra.html",width:"100%",height:"100%",frameborder:"0"},null,-1),n=[c];function i(_,d,h,l,m,p){return e(),s("div",a,n)}const u=t(r,[["render",i]]);export{u as default};

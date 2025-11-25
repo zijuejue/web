@@ -1,0 +1,16 @@
+package edu.sufe.bean;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.util.Date;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+
+public class LoginLog {
+    private String username;
+    private Date loginDate;
+}

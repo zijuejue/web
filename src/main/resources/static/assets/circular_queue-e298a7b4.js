@@ -1,0 +1,1 @@
+import{_ as e,o as t,c,a as o}from"./index-218b880e.js";const s={name:"ExternalHtml"},r={style:{width:"100%",height:"100%"}},a=o("iframe",{src:"/public/cycleQue.html",width:"100%",height:"100%",frameborder:"0"},null,-1),n=[a];function _(i,l,d,h,u,m){return t(),c("div",r,n)}const f=e(s,[["render",_]]);export{f as default};
